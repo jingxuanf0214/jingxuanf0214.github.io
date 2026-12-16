@@ -256,7 +256,7 @@ def build_html(theme):
     css = f"""
 @page {{ size:A4; margin:13mm 14mm 12mm 14mm; }}
 *{{box-sizing:border-box}} html,body{{margin:0;padding:0}}
-body{{font-family:{BODY_F};font-size:{BSZ};line-height:1.38;color:#15181c;
+body{{font-family:{BODY_F};font-size:{BSZ};line-height:1.36;color:#15181c;
      -webkit-font-smoothing:antialiased}}
 a{{color:#7a1420;text-decoration:none}}
 h1{{font-family:{DISP_F};font-size:{NSZ};font-weight:600;letter-spacing:{NLS};
@@ -272,7 +272,7 @@ h2:first-of-type{{margin-top:4pt}}
 .row .l{{flex:1 1 auto}}
 .row .r{{flex:0 0 auto;white-space:nowrap;color:#454b52;font-size:8.7pt}}
 .line{{margin:1.5pt 0 0}}
-.pub{{margin:2.6pt 0 0;padding-left:11pt;text-indent:-11pt}}
+.pub{{margin:1.8pt 0 0;padding-left:11pt;text-indent:-11pt}}
 ul{{margin:2.5pt 0 0;padding-left:12.5pt}}
 li{{margin:1.2pt 0}}
 li::marker{{color:#9aa0a6}}
