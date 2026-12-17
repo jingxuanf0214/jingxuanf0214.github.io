@@ -256,7 +256,7 @@ def build_html(theme):
     css = f"""
 @page {{ size:A4; margin:13mm 14mm 12mm 14mm; }}
 *{{box-sizing:border-box}} html,body{{margin:0;padding:0}}
-body{{font-family:{BODY_F};font-size:{BSZ};line-height:1.36;color:#15181c;
+body{{font-family:{BODY_F};font-size:{BSZ};line-height:1.30;color:#15181c;
      -webkit-font-smoothing:antialiased}}
 a{{color:#7a1420;text-decoration:none}}
 h1{{font-family:{DISP_F};font-size:{NSZ};font-weight:600;letter-spacing:{NLS};
@@ -279,6 +279,7 @@ li::marker{{color:#9aa0a6}}
 b{{font-weight:700}}
 u{{text-decoration:none;font-weight:700}}   /* her own name: bold, not underlined */
 .row,li,.pub{{break-inside:avoid;page-break-inside:avoid}}
+.row:has(+ ul){{break-after:avoid;page-break-after:avoid}}
 """
     return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n'
             f'<title>Jingxuan Fan CV</title>\n<style>{css}</style>\n'
