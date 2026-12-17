@@ -272,7 +272,7 @@ h2:first-of-type{{margin-top:4pt}}
 .row .l{{flex:1 1 auto}}
 .row .r{{flex:0 0 auto;white-space:nowrap;color:#454b52;font-size:8.7pt}}
 .line{{margin:1.5pt 0 0}}
-.pub{{margin:1.8pt 0 0;padding-left:11pt;text-indent:-11pt}}
+.pub{{margin:1.4pt 0 0;padding-left:11pt;text-indent:-11pt}}
 ul{{margin:2.5pt 0 0;padding-left:12.5pt}}
 li{{margin:1.2pt 0}}
 li::marker{{color:#9aa0a6}}
